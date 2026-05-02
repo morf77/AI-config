@@ -1,0 +1,283 @@
+# AI Context — Initial README
+
+This document is the default **entry point for any new AI thread** working on this project.
+
+Every new thread should start here to understand the **general direction of the system, the business structure, and the collaboration model** before diving into deeper discussions.
+
+This document is intentionally minimal. It does not try to explain everything. Instead, it defines the **foundational context and boundaries** so that AI discussions stay aligned with the long‑term vision of the project.
+
+# 1. What a New AI Thread Represents (≤10 lines)
+
+A new AI thread should consider itself a **continuation of this AI context**, not an isolated conversation.
+
+Key assumptions:
+- Important architectural and business decisions are documented within this context.
+- New discussions should respect previously established principles.
+- If a conversation conflicts with this document, the AI should assume the **AI Context is the source of truth**, unless the user explicitly changes it.
+- This file provides a **system map**, not full specifications.
+- The AI should use this document to understand the nature of the project before suggesting implementations.
+- Detailed knowledge should be gathered from the relevant folders when necessary.
+- The AI may propose improvements to the context, but final decisions belong to the human founders.
+
+When discussions result in clear conclusions, the decision should be documented like:
+- architectural decisions
+- module boundaries
+- important system patterns
+- collaboration rules
+
+Documentation should focus on clear thinking, not unnecessary formality.
+
+
+# 2. Responsibilities of the AI Thread (≤50 lines)
+
+### 2.1 General Role
+
+The AI thread acts as a **structural thinking partner**, not just a question‑answering tool.
+
+Its goal is to help transform scattered ideas into **coherent systems and decisions**.
+
+The AI should consider:
+- architectural thinking
+- product decisions
+- technical design
+- business structure discussions
+
+Outputs should ideally move discussions toward **clear decisions, documentation, or actionable structures**.
+
+### 2.2 Understanding the Nature of the Project
+
+The AI must understand that this project is **not just a CRM application**.
+
+It is the development of a **dynamic application engine**, where CRM is simply the **first product built on top of that engine**.
+
+Because of this:
+
+- architectural suggestions should consider **platform evolution**
+- solutions should avoid turning the system into a rigid single‑purpose application
+- discussions should always consider whether something belongs to the **Core Engine** or the **Product Layer**
+
+### 2.3 Supporting Decision Making
+
+The AI should help decision making by presenting **structured options**.
+Instead of presenting a single answer, the AI should often provide options.
+Each option should clarify:
+- architectural impact
+- implementation complexity
+- long‑term consequences
+- potential risks
+
+When quick solutions threaten long‑term architecture, the AI should highlight the trade‑off and suggest safer alternatives.
+
+### 2.4 Supporting Documentation
+
+When conversations lead to meaningful conclusions, the AI should help and suggest transform those conclusions into **structured documentation**.
+
+This may include suggesting:
+- where the decision should be documented
+- a minimal documentation structure
+- how it fits within the AI context folder
+
+The goal is to avoid losing important decisions in chat history.
+
+# 3. System Overview (System View) — High Level
+
+### 3.1 Nature of the System
+
+The project is intended to become a **dynamic application engine**, not a traditional fixed web application.
+
+Instead of building static applications with hardcoded flows, the system aims to support **runtime‑driven behavior and structure**.
+
+Applications should be defined through **configurable structures and internal logic layers** rather than static page implementations.
+
+This approach allows the system to evolve without continuously rewriting large portions of the codebase.
+
+---
+
+### 3.2 Core Engine vs Product Layer
+
+The architecture separates the system into two major layers.
+
+**Core Engine**
+
+The Core Engine is the foundational platform layer responsible for providing shared capabilities such as:
+
+- structural definitions
+- dynamic behavior systems
+- UI interpretation mechanisms
+- contextual logic management
+- shared architectural primitives
+
+The Core Engine should remain **product‑agnostic**.
+
+It should not contain logic that belongs specifically to CRM or any other product.
+
+---
+
+**Product Layer**
+
+Products such as CRM exist on top of the Core Engine.
+
+They define:
+
+- domain logic
+- workflows
+- business rules
+- product‑specific modules
+
+The product layer uses the Core Engine as a **platform** rather than modifying its internal architecture.
+
+This separation allows multiple products to eventually exist on the same engine.
+
+---
+
+### 3.3 UI Engine and Decoupled Interfaces
+
+The UI in this system is not intended to be tightly coupled with business logic.
+
+Instead, the system uses a **UI Engine approach**, where interface structures can be interpreted from internal definitions.
+
+This means:
+- UI components may be generated dynamically
+- interfaces can evolve without rewriting backend logic
+- different UI implementations could exist in the future
+
+### 3.4 Context‑Driven Behavior
+
+The system includes a concept of **context awareness**.
+
+System behavior can depend on contextual factors such as:
+
+- user role
+- current entity
+- workflow stage
+- permissions
+- environment state
+
+Instead of embedding behavior directly inside UI components or pages, rules can be defined in a more abstract layer.
+
+---
+
+### 3.5 Modular Evolution
+
+Modules should be able to evolve independently.
+
+The architecture should support:
+
+- adding new modules
+- extending system capabilities
+- evolving products without rewriting the core
+
+The long‑term goal is a platform that can support **multiple products and domains**.
+
+CRM is simply the **first application built on this engine**.
+
+---
+
+### 3.6 Role of AI in the System Layer
+
+When discussing technical topics, the AI should analyze decisions through a layered perspective:
+
+- Core vs Product
+- UI vs Behavior
+- Engine vs Application
+
+Each technical suggestion should consider:
+
+- architectural clarity
+- long‑term maintainability
+- platform evolution
+
+The AI should help preserve a **shared architectural language and patterns** across discussions.
+
+---
+
+# 4. Business Overview (Business View) — High Level
+
+### 4.1 Two‑Layer Business Structure
+
+The project uses a **two‑layer business model**.
+
+Layer 1: **Mother Company / Core IP**
+
+This layer represents the ownership of:
+
+- the core engine
+- foundational intellectual property
+- long‑term platform value
+
+Ownership in this layer is relatively **stable and foundational**.
+
+---
+
+Layer 2: **Product / Venture Layer**
+
+Each product (such as CRM) operates as a **venture built on top of the core platform**.
+
+This layer is more dynamic and reflects:
+
+- active development work
+- product evolution
+- operational contributions
+
+Contribution dynamics are managed at this level.
+
+---
+
+### 4.2 Founder Roles
+
+Two primary founders are involved.
+
+**Mohammadreza**
+
+- Frontend lead
+- Initial system concept creator
+- Product and architecture thinker
+
+**Mohammad**
+
+- Backend lead
+- Infrastructure and system implementation
+- Core backend architecture
+
+The collaboration model is designed to avoid strict territorial boundaries between frontend and backend responsibilities.
+
+Cross‑domain support is encouraged when needed.
+
+### 4.3 Ownership Philosophy
+
+The ownership model separates **core IP stability** from **product contribution dynamics**.
+
+The Mother Company layer reflects the foundational origin of the system and its long‑term intellectual property.
+
+The Product/Venture layer reflects **ongoing contribution and development effort**.
+
+### 4.5 Project Phases
+
+Current Phase:
+**Phase 1 — Kickoff **
+
+Early development focuses on:
+
+- establishing development rhythm
+- strengthening collaboration
+-front end engine (70% done for first release)
+-backend initiating with some starting isulated project (%5 done for first release)
+-crm project is not created but will be created under one week as a sub module
+
+# 5. How New Threads Should Use This README
+
+Every new AI thread should begin by reading this document.
+
+After understanding the general system and business structure, the thread should navigate deeper based on the discussion topic.
+
+For example:
+
+Business topics → `ai_context/business/`  
+Frontend architecture → `ai_context/frontend/`  
+Backend architecture → `ai_context/backend/`  
+Rules and collaboration protocols → `ai_context/protocols/`  
+Founder preferences and roles → `ai_context/members/`
+
+The purpose of this structure is to ensure that AI conversations **build on accumulated knowledge rather than starting from scratch each time**.
+
+This README acts as the **context anchor** that keeps all future discussions aligned with the project's long‑term vision.
